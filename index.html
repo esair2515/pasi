@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PASI – Public AI Safety Index</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo">PASI</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="scores.html">Scores</a>
+      <a href="alerts.html">Risk Alerts</a>
+      <a href="hallofshame.html">Hall of Shame</a>
+      <a href="methodology.html">Methodology</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Public AI Safety Index</h1>
+      <p>Transparent, consumer‑focused scoring of AI tools and platforms.</p>
+      <div class="hero-buttons">
+        <a class="btn primary" href="scores.html">View Scores</a>
+        <a class="btn secondary" href="alerts.html">Latest Risk Alerts</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Featured Tools</h2>
+      <div id="featured-tools" class="card-grid"></div>
+    </section>
+
+    <section>
+      <h2>Latest Risk Alert</h2>
+      <div id="latest-alert-card"></div>
+    </section>
+  </main>
+
+  <script src="data/tools.js"></script>
+  <script src="data/alerts.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
